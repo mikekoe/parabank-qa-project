@@ -19,7 +19,7 @@ public class baseTest {
                 .setAutomationName("UiAutomator2")
                 .setDeviceName("Android Emulator")
                 .setUdid(System.getProperty("udid", "emulator-5554"))
-                .setApp(Path.of("/apk/Android-MyDemoAppRN.apk")
+                .setApp(Path.of("apk", "Android-MyDemoAppRN.apk")
                         .toAbsolutePath().toString())
                 .setAppPackage("com.saucelabs.mydemoapp.rn")
                 .setAppActivity(".MainActivity")

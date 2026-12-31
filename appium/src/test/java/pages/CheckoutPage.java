@@ -1,13 +1,27 @@
+
 package pages;
 
 import base.basePage;
 import io.appium.java_client.android.AndroidDriver;
-import org.openqa.selenium.By;
 import io.appium.java_client.AppiumBy;
+import org.openqa.selenium.By;
 
 public class CheckoutPage extends basePage {
+
     private final By proceed =
             AppiumBy.accessibilityId("Proceed To Checkout button");
+
+    private final By fullName =
+            AppiumBy.accessibilityId("Full Name* input field");
+    private final By address =
+            AppiumBy.accessibilityId("Address Line 1* input field");
+    private final By city =
+            AppiumBy.accessibilityId("City* input field");
+    private final By zip =
+            AppiumBy.accessibilityId("Zip Code* input field");
+    private final By country =
+            AppiumBy.accessibilityId("Country* input field");
+
     private final By toPayment =
             AppiumBy.accessibilityId("To Payment button");
 
@@ -33,7 +47,15 @@ public class CheckoutPage extends basePage {
 
     public void continueToPayment() {
         click(proceed);
+
+        enter(fullName, "Mana Oliver");
+        enter(address, "10 Test Street");
+        enter(city, "Lagos");
+        enter(zip, "100001");
+        enter(country, "Nigeria");
+
         click(toPayment);
+        visible(cardNumber);
     }
 
     public void submitEmptyCardDetails() {

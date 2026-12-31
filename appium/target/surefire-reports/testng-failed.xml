@@ -8,8 +8,6 @@
           <include name="tearDown"/>
           <include name="emptyCardDetailsShouldBeRejected"/>
           <include name="setUp"/>
-          <include name="invalidPasswordShouldDisplayError"/>
-          <include name="validLoginShouldOpenProducts"/>
         </methods>
       </class> <!-- tests.LoginCheckoutTest -->
     </classes>
