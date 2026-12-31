@@ -1,0 +1,58 @@
+{
+	"id": "170a3c0f-8e31-46ab-807e-881ec351a247",
+	"name": "Parabank env",
+	"values": [
+		{
+			"key": "baseUrl",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "customerId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "username",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "sessionId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "accountId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "fromAccountId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "toAccountId",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-12-31T07:26:42.422Z",
+	"_postman_exported_using": "Postman/12.41.3"
+}

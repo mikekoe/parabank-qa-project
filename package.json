@@ -9,10 +9,12 @@
     "undici-types": "^8.9.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.1",
-    "@types/node": "^26.6.12"
+    "@playwright/test": "^1.66.1"
   },
-  "scripts": {},
+  "scripts": {
+    "test": "npx playwright test",
+    "test:report": "npx playwright show-report"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mikekoe/parabank-qa-project.git"
