@@ -1,0 +1,28 @@
+{
+  "name": "parabank-qa-project",
+  "version": "1.0.0",
+  "description": "End-to-end Quality Assurance of a money transfer platform",
+  "main": "index.js",
+  "dependencies": {
+    "playwright": "^1.66.1",
+    "playwright-core": "^1.66.1",
+    "undici-types": "^8.9.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  },
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mikekoe/parabank-qa-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mikekoe/parabank-qa-project/issues"
+  },
+  "homepage": "https://github.com/mikekoe/parabank-qa-project#readme"
+}
